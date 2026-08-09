@@ -1,0 +1,41 @@
+{
+  "model_file_hash": "01999f17c39cc3074afae5e9c539bc82d45f2dd7faa3917c66cbef76fce8c0c2",
+  "qa_results": [
+    {
+      "question": "What is the story with ID 486,901 about?",
+      "router_mode": "id_lookup",
+      "stories_used": 1,
+      "answer": "This story is about a virtual reality adventure where Jack Turner, a former computer programmer turned VR adventurer, uses his coding skills to create a character named \"Rogue Knight\" and joins a guild called the \"Heroes of the Lost Realm.\" They embark on a quest to find a lost realm within the VR system, encountering various characters and uncovering a web of intrigue. The story culminates in a battle against a dark sorceress named \"Veil of Shadows,\" with the revelation that the guild's leader, \"Mastermind,\" is the founder of NeuroTech, the company that created the VR system. The story explores themes of adventure, betrayal, and the blurred lines between reality and virtuality."
+    },
+    {
+      "question": "What is the story with ID 999999999 about?",
+      "router_mode": "id_lookup",
+      "stories_used": 0,
+      "answer": "No story with that ID exists in this dataset."
+    },
+    {
+      "question": "Tell me about The Final Jest",
+      "router_mode": "title_lookup",
+      "stories_used": 1,
+      "answer": "This story is an apocalyptic comedy about Jack and Sarah, a former soldier and a scientist, who form an unlikely duo in a post-apocalyptic world. They work together to bring laughter and hope to the survivors in a small town called Havenville, which they have transformed into a safe haven called \"The Laughter Zone\". Their efforts inspire others to rise up against tyranny and rebuild their world, demonstrating the power of laughter and the indomitable spirit of humanity."
+    },
+    {
+      "question": "title_lookup",
+      "router_mode": "semantic",
+      "stories_used": 2,
+      "answer": "The title of the story is \"The Cryptic Code.\""
+    },
+    {
+      "question": "Tell me about stories in the Science Fiction genre",
+      "router_mode": "genre_filter",
+      "stories_used": 5,
+      "answer": "Certainly! The Science Fiction genre is rich with stories that explore futuristic concepts, advanced technology, space exploration, and the human condition in the context of the unknown and the extraordinary. Here are brief descriptions of the stories provided:\n\n1. **The Chronicles of the Cosmic Rift**: This story is set in the year 2250 and follows Dr. Amelia Hart and her team as they explore cosmic rifts, mysterious energy anomalies in space. They encounter alien life forms and ancient artifacts, leading to a confrontation with a malevolent entity called the Enigma that seeks to conquer the galaxy. The crew must fight to save the galaxy and fulfill a prophecy that leads to the birth of a hero who will defeat the Enigma.\n\n2. **The Quantum Voyagers**: In 3025, humanity faces extinction due to depleted resources on Earth. The Quantum Voyagers, autonomous spacecraft with AI, are sent to find a new home. They discover a planet, New Earth, already inhabited by an alien civilization,"
+    },
+    {
+      "question": "Find me a story about adventure  and friendship",
+      "router_mode": "semantic",
+      "stories_used": 2,
+      "answer": "Title: The Chronicles of the Enchanted Lamp\n\nGenre: Supernatural Comedy\n\nOnce upon a time, in the bustling city of New York, lived a young man named Jack. Jack was an ordinary, hardworking man who spent his days as a janitor in a high-rise office building and his nights studying to become an architect. Little did he know, his life was about to take an extraordinary turn.\n\nOne day, as Jack was cleaning the office after hours, he stumbled upon a dusty old lamp hidden under a pile of documents in the storage room. The lamp was unlike anything he had ever seen before, with a unique pattern of swirling gold and silver on its surface. Intrigued, Jack picked up the lamp and began wiping off the dust.\n\nSuddenly, the lamp lit up and a magical, booming voice echoed throughout the room, \"Rub me and grant me your wish!\"\n\nJack, both amazed and skeptical, rubbed the lamp hesitantly. To his surprise, a genie appeared"
+    }
+  ]
+}

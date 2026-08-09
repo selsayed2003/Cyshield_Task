@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large model files -- see README for how to re-download
+Task1/models/*.gguf
+Task3/models/*.onnx
+Task3/models/*.onnx.data
+
+# Generated data / indices -- see README for how to regenerate
+Task1/qdrant_data/
+Task2/data/*.npy
+Task2/data/progress.txt
+
+# Trained model artifact -- regenerate via train_classifier.py
+Task2/results/*.joblib
